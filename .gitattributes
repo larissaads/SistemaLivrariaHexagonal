@@ -1,0 +1,2 @@
+# O make não aceita quebras de linha do Windows.
+Makefile text eol=lf
